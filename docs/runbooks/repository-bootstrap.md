@@ -10,7 +10,7 @@ Status: **staged locally**. GitHub-side rulesets are applied after the mirror ex
 
 ```json
 {
-  "repository": "gardusi-gustavo/package-rb",
+  "repository": "organization-oss/package-rb",
   "default_branch": "main",
   "required_approvals": 1,
   "squash_merge": true,
