@@ -1,7 +1,7 @@
 # package-rb
 
-Ruby reference package: a gem library, a CLI example, Minitest tests, and
-RubyGems release notes.
+Ruby reference package: a gem library, Minitest tests, and RubyGems release
+notes.
 
 ## Layout
 
@@ -9,7 +9,6 @@ RubyGems release notes.
 | --- | --- |
 | `lib/` | publishable gem code |
 | `test/` | Minitest tests |
-| `examples/cli.rb` | full CLI example |
 | `docs/` | usage and release notes |
 
 ## Build
